@@ -1,2 +1,4 @@
 # MIR-fixing-Walgelijk-and-linux-port
-YOU DONT MUST START MIR ON WINE. Fixing ~7 bugs Walgelijk engine and fixing visual-problems on linux.
+You shouldn't run Wine for MIR anymore. Fixing ~7 bugs in Walgelijk engine and fixing visual problems on Linux in MIR.
+Fixed by AI, because I'm a little dumby.
+Engine created by Studio Minus.
